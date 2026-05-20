@@ -2,7 +2,7 @@
 # WireShark Dissectors to Support Debug/Development of the V2G
 # protocols (ISO 15118) standards.
 #
-cmake_minimum_required(VERSION 3.14)
+cmake_minimum_required(VERSION 3.21)
 cmake_policy(SET CMP0048 NEW)
 
 if("${CMAKE_SOURCE_DIR}" STREQUAL "${CMAKE_BINARY_DIR}")
@@ -14,7 +14,7 @@ endif()
 project(wireshark-v2g VERSION 0.8.0.0)
 
 # Set the default C/C++ standards
-set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD 23)
 set(CMAKE_C_STANDARD_REQUIRED True)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
